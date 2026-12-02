@@ -93,7 +93,7 @@ export const BentoGrid: FC = () => {
           ))}
         </div>
         <p className="mt-4 text-xs leading-relaxed text-neon-dim">
-          Aviation · Hospitality · Fintech · IoT
+          Aviation · Hospitality · Farm IoT · Bulk payments
         </p>
       </Panel>
 
@@ -163,9 +163,11 @@ export const BentoGrid: FC = () => {
             </article>
           ))}
         </div>
-        <p className="mt-6 max-w-4xl text-xs leading-relaxed text-neon-dim md:text-sm">
-          {profile.additionalWork}
-        </p>
+        {profile.additionalWork ? (
+          <p className="mt-6 max-w-4xl text-xs leading-relaxed text-neon-dim md:text-sm">
+            {profile.additionalWork}
+          </p>
+        ) : null}
       </Panel>
 
       {/* Skills */}
@@ -226,7 +228,7 @@ export const BentoGrid: FC = () => {
           <div>
             <h2 className="font-display text-2xl tracking-wide text-neon md:text-3xl">Let&apos;s connect</h2>
             <p className="mt-2 max-w-xl text-sm text-neon-soft">
-              I am open to building and improving software systems of any kind. If you need help with the server side, how the pieces fit together, or APIs that stay reliable in real use, get in touch.
+              Based in Bengaluru and open to relocate. If you need help with service boundaries, shared identity, or APIs that stay reliable in real use, get in touch.
             </p>
             <div className="mt-5 space-y-2 text-sm">
               <p>
